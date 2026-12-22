@@ -2,11 +2,11 @@
 
 ### Final-Year Computer Engineering Student | Aspiring AI/ML Engineer
 
-I'm interested in building practical applications using Artificial Intelligence, Machine Learning, Deep Learning, and software engineering.
+I'm interested in building practical applications using Artificial Intelligence, Machine Learning, Deep Learning, and cloud computing.
 
 - 🎓 B.Tech in Computer Engineering — DBATU
 - 🤖 Interested in AI/ML, Generative AI, NLP, and Computer Vision
-- 🔬 Working on multimodal deepfake detection
+- 🔬 Working on multimodel deepfake detection
 - 🌱 Strengthening my knowledge of Machine Learning, DSA, and backend development
 - 💻 Building projects that combine research and practical implementation
 
@@ -24,7 +24,7 @@ I'm interested in building practical applications using Artificial Intelligence,
 
 ### Featured Projects
 
-**RealityLens — Multimodal Deepfake Detection**
+**RealityLens — Multimodel Deepfake Detection**
 
 A deep learning-based platform for analyzing image, video, and audio authenticity.
 
